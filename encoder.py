@@ -196,13 +196,6 @@ class EventSequenceEncoder(nn.Module):
         df_sorted = df.sort_values('timestamp')
         sequences = dict(tuple(df_sorted.groupby('actor')))
         
-        # TODO: remove
-        # # Encode each actor's sequence progressively
-        # progressive_embeddings = {}
-        # for actor, actor_df in sequences.items():
-        #     progressive_embeddings[actor] = self.encode_progressive_sequence(actor_df)
-        
-        
         # Encode each actor's sequence progressively
         all_embeddings = []
         metadata = []
