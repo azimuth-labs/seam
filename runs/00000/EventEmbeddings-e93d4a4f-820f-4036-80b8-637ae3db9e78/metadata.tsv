@@ -1,0 +1,29 @@
+step	event_name	timestamp	movies_number	position	id	title	category	rating	movie_duration	video_quality	volume	subtitles	search_results	browser	app	country	language	actor	experiment	variant
+1	signup	2024-01-01 05:00:32.198000	nan	nan	None	None	None	nan	nan	None	nan	nan	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+2	home_page	2024-01-01 05:00:35.666000	26.0	nan	None	None	None	nan	nan	None	nan	nan	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+3	home_page_click	2024-01-01 05:00:46.916000	nan	5.0	None	None	None	nan	nan	None	nan	nan	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+4	movie_page	2024-01-01 05:00:46.934000	nan	nan	4	12 Angry Men	crime	9.0	5760.0	None	nan	nan	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+5	trailer_start	2024-01-01 05:00:50.340000	nan	nan	None	None	None	nan	nan	None	nan	nan	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+6	trailer_end	2024-01-01 05:02:49.419000	nan	nan	None	None	None	nan	nan	None	nan	nan	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+7	home_page	2024-01-01 05:02:55.447000	19.0	nan	None	None	None	nan	nan	None	nan	nan	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+8	search_page	2024-01-01 05:02:59.428000	nan	nan	None	None	None	nan	nan	None	nan	nan	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+9	search_results_page	2024-01-01 05:03:09.007000	nan	nan	None	None	None	nan	nan	None	nan	nan	10	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+10	home_page	2024-01-01 05:03:13.452000	20.0	nan	None	None	None	nan	nan	None	nan	nan	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+11	search_page	2024-01-01 05:03:17.472000	nan	nan	None	None	None	nan	nan	None	nan	nan	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+12	search_results_page	2024-01-01 05:03:26.851000	nan	nan	None	None	None	nan	nan	None	nan	nan	12	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+13	search_page	2024-01-01 05:03:30.961000	nan	nan	None	None	None	nan	nan	None	nan	nan	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+14	search_results_page	2024-01-01 05:03:40.935000	nan	nan	None	None	None	nan	nan	None	nan	nan	8	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+15	search_page	2024-01-01 05:03:45.288000	nan	nan	None	None	None	nan	nan	None	nan	nan	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+16	search_results_page	2024-01-01 05:03:55.041000	nan	nan	None	None	None	nan	nan	None	nan	nan	12	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+17	search_click	2024-01-01 05:04:07.179000	nan	1.0	None	None	None	nan	nan	None	nan	nan	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+18	movie_page	2024-01-01 05:04:07.220000	nan	nan	6	Pulp Fiction	crime	8.9	9240.0	None	nan	nan	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+19	watch_start	2024-01-01 05:04:16.777000	nan	nan	4	12 Angry Men	crime	9.0	5760.0	None	nan	nan	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+20	watch_heartbeat	2024-01-01 05:09:19.636000	nan	nan	4	12 Angry Men	crime	9.0	5760.0	1080p	62.0	0.0	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+21	watch_heartbeat	2024-01-01 05:14:24.443000	nan	nan	4	12 Angry Men	crime	9.0	5760.0	1080p	62.0	0.0	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+22	watch_heartbeat	2024-01-01 05:19:23.865000	nan	nan	4	12 Angry Men	crime	9.0	5760.0	1080p	62.0	0.0	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+23	watch_heartbeat	2024-01-01 05:24:24.189000	nan	nan	4	12 Angry Men	crime	9.0	5760.0	1080p	62.0	0.0	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+24	watch_heartbeat	2024-01-01 05:29:23.311000	nan	nan	4	12 Angry Men	crime	9.0	5760.0	1080p	62.0	0.0	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+25	watch_heartbeat	2024-01-01 05:34:29.312000	nan	nan	4	12 Angry Men	crime	9.0	5760.0	1080p	62.0	0.0	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+26	watch_heartbeat	2024-01-01 05:39:31.318000	nan	nan	4	12 Angry Men	crime	9.0	5760.0	1080p	62.0	0.0	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+27	watch_heartbeat	2024-01-01 05:44:41.147000	nan	nan	4	12 Angry Men	crime	9.0	5760.0	1080p	62.0	0.0	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
+28	watch_heartbeat	2024-01-01 05:49:37.100000	nan	nan	4	12 Angry Men	crime	9.0	5760.0	1080p	62.0	0.0	None	chrome	ios	us	english	e93d4a4f-820f-4036-80b8-637ae3db9e78	None	None
