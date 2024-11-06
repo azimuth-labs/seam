@@ -1,5 +1,0 @@
-embeddings {
-  tensor_name: "EventEmbeddings-e93d4a4f-820f-4036-80b8-637ae3db9e78:00000"
-  metadata_path: "00000/EventEmbeddings-e93d4a4f-820f-4036-80b8-637ae3db9e78/metadata.tsv"
-  tensor_path: "00000/EventEmbeddings-e93d4a4f-820f-4036-80b8-637ae3db9e78/tensors.tsv"
-}
