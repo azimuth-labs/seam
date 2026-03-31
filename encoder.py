@@ -5,18 +5,6 @@ import pandas as pd
 import numpy as np
 from typing import Dict, List, Union, Tuple
 import hashlib
-import random
-
-# def seed_everything(seed=42):
-#     random.seed(seed)
-#     np.random.seed(seed)
-#     torch.manual_seed(seed)
-#     torch.cuda.manual_seed(seed)
-#     torch.cuda.manual_seed_all(seed)  # if you are using multi-GPU
-#     torch.backends.cudnn.deterministic = True
-#     torch.backends.cudnn.benchmark = False
-
-# seed_everything()
 
 def deterministic_hash(s):
     return int(hashlib.sha256(s.encode('utf-8')).hexdigest(), 16)
@@ -243,7 +231,6 @@ class EventSequenceEncoder(nn.Module):
 def log_embeddings_to_tensorboard(embeddings_per_actor: Dict[str, List[torch.Tensor]], 
                                   metadata_per_actor: Dict[str, List[List[str]]], 
                                   metadata_header: List[str], 
-                                  stepped: bool = False, 
                                   log_dir: str = './runs'):
     # Initialize TensorBoard SummaryWriter
     writer = SummaryWriter(log_dir=log_dir)
