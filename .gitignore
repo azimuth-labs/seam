@@ -1,4 +1,6 @@
-
-/__pycache__
+__pycache__/
 *.pyc
 /runs
+/checkpoints
+*.egg-info/
+.venv/

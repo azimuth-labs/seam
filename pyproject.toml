@@ -1,28 +1,35 @@
-[tool.poetry]
+[project]
 name = "seam"
-version = "0.1.0"
-description = "Sequence Embedding Model"
-authors = ["Will Sweet <williebsweet@gmail.com>"]
+version = "0.2.0"
+description = "Sequence Embedding Analytics Model"
 readme = "README.md"
-package-mode = false
+requires-python = ">=3.10"
+authors = [{ name = "Will Sweet", email = "williebsweet@gmail.com" }]
+dependencies = [
+    "torch>=2.5.1",
+    "numpy>=1.24.1",
+    "pandas>=2.0",
+    "pyarrow>=14.0",
+    "pydantic>=2.0",
+    "scikit-learn>=1.5.2",
+    "tensorboard>=2.18.0",
+    "matplotlib>=3.9.2",
+    "seaborn>=0.13.2",
+    "plotly>=5.24.1",
+    "umap-learn>=0.5",
+    "tqdm>=4.66",
+]
 
-[tool.poetry.dependencies]
-python = "^3.9"
-datasets = "2.14.6"
-openai = "1.2.2"
-plotly = "^5.24.1"
-scikit-learn = "^1.5.2"
-numpy = "1.24.1"
-nbformat = "^5.10.4"
-matplotlib = "^3.9.2"
-seaborn = "^0.13.2"
-tensorboard = "^2.18.0"
-torch = "^2.5.1"
-transformers = "^4.46.1"
+[project.optional-dependencies]
+dev = ["ruff", "pytest", "ipykernel"]
 
-[tool.poetry.group.dev.dependencies]
-ipykernel = "^6.29.5"
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
 
 [build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+requires = ["hatchling"]
+build-backend = "hatchling.build"
